@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add *)",
+      "Bash(pnpm run *)",
+      "Bash(pnpm prisma *)",
+      "Bash(pnpm build *)"
+    ]
+  }
+}
